@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة سين جيم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <h1>لعبة سين جيم</h1>
+    <select id="category-select">
+      <option value="">اختر التصنيف</option>
+      <option value="أحاديث">أحاديث</option>
+      <option value="أسئلة_عامة">أسئلة عامة</option>
+      <option value="إعلام">إعلام</option>
+      <option value="تاريخ">تاريخ</option>
+      <option value="رياضة">رياضة</option>
+      <option value="قصص_الأنبياء">قصص الأنبياء</option>
+      <option value="ثقافة_إسلامية">ثقافة إسلامية</option>
+      <option value="مسلسلات">مسلسلات</option>
+      <option value="خمن_الصورة">خمن الصورة</option>
+    </select>
+    <button id="start-btn">ابدأ</button>
+    <div id="question-box" style="display:none;">
+      <div id="timer"></div>
+      <div id="question"></div>
+      <img id="question-image" src="" alt="صورة السؤال" style="max-width:100%; display:none; filter: blur(5px); margin-top:10px;" />
+      <div id="options"></div>
+    </div>
+    <div id="score" style="display:none;"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
